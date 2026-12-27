@@ -1,70 +1,68 @@
-🚀 Kanban Board
+# Kanban Board
 
-Aplicação de Kanban desenvolvida com Python e HTML/CSS para organização visual de tarefas em fluxo estruturado.
+Quadro Kanban local para organizar tarefas e acompanhar seu progresso por meio de uma interface visual. O projeto utiliza Python para gerar uma página HTML autônoma, com CSS e JavaScript responsáveis pela interface e pela interação.
 
-O projeto simula um quadro Kanban clássico com colunas de progresso e persistência automática dos dados no navegador.
+## Funcionalidades
 
-📌 Funcionalidades
+- Quatro colunas iniciais: A Fazer, Em Progresso, Revisão e Concluído.
+- Criação, edição, exclusão e movimentação de cartões por arrastar e soltar.
+- Cadastro de título, descrição, tag e prazo para cada tarefa.
+- Adição de novas colunas e contagem de cartões por coluna.
+- Persistência automática no navegador por meio de `localStorage`.
+- Importação e exportação do quadro em JSON.
+- Interface responsiva.
 
-Criação de cartões
+## Tecnologias
 
-Movimentação entre colunas
+| Tecnologia | Responsabilidade |
+| --- | --- |
+| Python 3 | Geração do arquivo HTML |
+| HTML5 e CSS3 | Estrutura e apresentação da interface |
+| JavaScript | Gerenciamento de estado, eventos e persistência |
+| JSON | Intercâmbio dos dados |
+| Git e GitHub | Controle de versão |
 
-Edição e exclusão de tarefas
+## Como executar
 
-Criação dinâmica de novas colunas
+Pré-requisitos: Python 3, Git e um navegador atualizado. Não há dependências Python externas.
 
-Exportação de dados em JSON
-
-Importação de dados em JSON
-
-Persistência automática no navegador (Local Storage)
-
-🛠 Tecnologias utilizadas
-
-Python
-
-HTML5
-
-CSS3
-
-JavaScript
-
-Git
-
-GitHub
-
-🗂 Estrutura do Projeto
-kanban/
-│
-├── kanban.py
-├── kanban.html
-├── .gitignore
-└── README.md
-▶️ Como executar
-
-Clone o repositório:
-
+```bash
 git clone https://github.com/Mayumixzz/Kanban.git
-
-Acesse a pasta do projeto:
-
 cd Kanban
-
-Execute o arquivo Python para gerar o HTML:
-
 python kanban.py
+```
 
-Abra o arquivo kanban.html no navegador.
+Abra o arquivo `kanban.html`, gerado na pasta atual, no navegador.
 
-🎯 Objetivo do Projeto
+## Estrutura do projeto
 
-Este projeto foi desenvolvido com foco em:
+```text
+Kanban/
+├── kanban.py     # Código-fonte e gerador da aplicação
+├── .gitignore   # Exclusões do controle de versão
+└── README.md    # Documentação
+```
 
-Estruturação de fluxo de tarefas
+O arquivo `kanban.html` é gerado durante a execução.
 
-Organização visual
+## Fluxo da aplicação
 
-Reforço de fundamentos de front-end
+1. Execute o script Python para gerar a interface HTML.
+2. Abra a interface no navegador.
+3. Crie ou movimente cartões entre as colunas.
+4. O JavaScript atualiza o estado e salva os dados localmente.
+5. Exporte o JSON para manter uma cópia do quadro ou importe uma cópia anterior.
 
-Aplicação de versionamento com Git
+## Escopo e limitações
+
+O projeto é uma aplicação local: não possui servidor, autenticação, banco de dados remoto ou sincronização entre dispositivos. A disponibilidade do armazenamento e da área de transferência depende do navegador. Utilize a exportação JSON como cópia de segurança.
+
+Este projeto demonstra fundamentos de desenvolvimento web, organização de tarefas, manipulação de dados JSON e versionamento de código.
+
+---
+
+## English summary
+
+A local Kanban board built with Python, HTML, CSS, and JavaScript. It provides task creation and editing, drag-and-drop between columns, browser-based persistence, and JSON import/export. Run `python kanban.py` and open the generated `kanban.html` in your browser.
+
+**Author:** [Fernanda Mayumi Sato](https://github.com/Mayumixzz)
